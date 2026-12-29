@@ -5,8 +5,9 @@ Next.js (App Router) + TypeScript app for managing personal notes: list with sea
 ## Routes
 
 - `/` — home page
-- `/notes/filter/all` — all notes with search, pagination, creation and deletion
+- `/notes/filter/all` — all notes with search, pagination and deletion
 - `/notes/filter/Work` — notes filtered by tag. The other tags are `Todo`, `Personal`, `Meeting` and `Shopping`.
+- `/notes/action/create` — note creation form. The draft is kept in a Zustand store and persisted to `localStorage` until the note is created.
 - `/notes/[id]` — opens a preview over the list when you click **View details**. Close it with **Close**, Escape or a backdrop click to return to the same list. Opening the URL directly or refreshing shows a standalone page.
 - Unknown paths and invalid filters show the custom 404 page.
 
